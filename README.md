@@ -21,4 +21,20 @@ A responsive web application built with **HTML, CSS, and JavaScript** that helps
 - **JavaScript (Vanilla)** – Logic for calculations and dynamic updates  
 
 ## 📂 Project Structure
+├── index.html   # Main HTML file
+├── style.css    # Styling and layout
+└── script.js    # Calculation logic
+
+
+## 📖 How to Use
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/pradeesh-p-d/First-Project.git
+
+   
+2. Open index.html in your browser.
+3. Enter your weight, height, age, gender, and activity level.
+4. Click Calculate to see your daily caloric needs and body type.
+
+
 
